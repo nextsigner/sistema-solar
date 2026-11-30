@@ -5,12 +5,13 @@ Sistema solar animado en QtQuick3D para correr en [Runik](https://github.com/nex
 ## Dos modos: Astronomía y Astrología
 Arriba están los botones **🔭 Astronomía** y **✨ Astrología** (en la PC, la tecla **A** cambia de modo). La escena 3D es la misma en los dos; lo que cambia es la ficha de cada cuerpo:
 - **Astronomía**: tipo de cuerpo, diámetro, distancia al Sol, rotación, duración del año, lunas y un dato curioso.
-- **Astrología**: mitología, naturaleza de su energía, qué simboliza, signo que rige, dignidades (exaltación, exilio y caída), tiempo de retorno visto desde la Tierra (geocéntrico) y retrogradaciones. La Tierra explica por qué la astrología es geocéntrica e incluye a la Luna. Plutón también tiene su ficha.
+- **Astrología**: mitología griega y romana, cómo lo llamaban otras culturas (Egipto, incas, vikingos, árabes, India, Babilonia, China, mayas), naturaleza de su energía, qué simboliza, signo que rige, dignidades (exaltación, exilio y caída), tiempo de retorno visto desde la Tierra (geocéntrico) y retrogradaciones. La Tierra explica por qué la astrología es geocéntrica. La Luna y Plutón también tienen su ficha en los dos modos.
 
 Si el texto no entra en la pantalla, la ficha se desplaza con el dedo. Los botones tienen nombres para TalkBack.
 
 ## Cómo se usa
-- Tocá un cuerpo en la escena 3D, o su botón en la barra de abajo, y la cámara viaja hasta él.
+- Tocá un cuerpo en la escena 3D, o su botón en la barra de abajo, y la cámara viaja hasta él. La Luna es el segundo botón, después del Sol.
+- En horizontal, los botones de abajo se achican solos para que entren todos en una fila.
 - **Modos de vista** (a la derecha):
   - **Seguir**: la cámara acompaña al cuerpo desde el lado iluminado. En la vista general gira lentamente.
   - **Manual**: arrastrá con el dedo para girar alrededor del cuerpo y pellizcá para acercar o alejar. Si arrastrás en cualquier modo, pasa solo a Manual.

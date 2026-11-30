@@ -37,123 +37,153 @@ Window {
 
     // r: radio visual · d: distancia visual · per: período orbital (años) · inc: inclinación de la órbita
     // dato/curio: ficha astronómica · astro/astroCurio: ficha astrológica (vista desde la Tierra)
-    // glifo: símbolo astrológico (\uFE0E fuerza la versión de texto, no emoji)
+    // glifo: símbolo astrológico (︎ fuerza la versión de texto, no emoji)
+    // La Luna no orbita al Sol en la escena: gira alrededor de la Tierra (ver Repeater3D).
     readonly property var cuerpos: [
-        { n: "Sol", r: 60, d: 0, per: 1, inc: 0, col: "#ffcc33", tex: "sol.jpg", glifo: "\u2609",
+        { n: "Sol", r: 60, d: 0, per: 1, inc: 0, col: "#ffcc33", tex: "sol.jpg", glifo: "☉",
           dato: [["Tipo", "Estrella enana amarilla (G2V)"], ["Diámetro", "1.392.700 km"], ["Edad", "Unos 4.600 millones de años"], ["Masa", "El 99,8 % de todo el sistema solar"], ["Temperatura", "5.500 °C en la superficie"]],
           curio: "Su luz tarda unos 8 minutos y 20 segundos en llegar a la Tierra.",
-          astro: [["Mitología", "Helios (griego) y Sol (romano), que recorría el cielo en su carro de fuego; luego se lo asoció con Apolo"],
+          astro: [["Mitología", "Grecia: Helios · Roma: Sol. Recorría el cielo en su carro de fuego; luego se lo asoció con Apolo"],
+                  ["Otras culturas", "Egipto: Ra\nIncas: Inti\nVikingos: Sól (Sunna)\nÁrabes: Shams\nIndia: Surya\nBabilonia: Shamash\nMexicas: Tonatiuh"],
                   ["Naturaleza", "Luminaria diurna, masculina, caliente y seca"],
                   ["Simboliza", "Identidad, voluntad, vitalidad, propósito y la figura paterna"],
-                  ["Regente de", "Leo ♌\uFE0E"],
+                  ["Regente de", "Leo ♌︎"],
                   ["Dignidades", "Exaltado en Aries · Exilio en Acuario · Caída en Libra"],
                   ["Retorno", "1 año: recorre todo el zodíaco y pasa unos 30 días en cada signo"],
                   ["Retrógrado", "Nunca: siempre avanza, cerca de 1° por día"]],
           astroCurio: "Cada cumpleaños el Sol vuelve al grado exacto que ocupaba al nacer: eso se llama «retorno solar»." },
-        { n: "Mercurio", r: 6, d: 110, per: 0.241, inc: 0, col: "#a8a39d", tex: "mercurio.jpg", glifo: "\u263F\uFE0E",
+        { n: "Luna", r: 3, d: 0, per: 0.0748, inc: 0, col: "#d8d8d0", tex: "luna.jpg", glifo: "☽︎",
+          dato: [["Tipo", "Satélite natural de la Tierra"], ["Diámetro", "3.474 km"], ["Distancia a la Tierra", "384.400 km (media)"], ["Rotación", "27,3 días: siempre nos muestra la misma cara"], ["Órbita", "27,3 días (29,5 de luna nueva a luna nueva)"], ["Gravedad", "Un sexto de la terrestre"]],
+          curio: "Se aleja de la Tierra unos 3,8 cm por año. En 1969 el Apolo 11 llevó a los primeros humanos a caminar sobre ella.",
+          astro: [["Mitología", "Grecia: Selene · Roma: Luna. También se la asocia con Artemisa (Diana), diosa de la noche y la caza"],
+                  ["Otras culturas", "Egipto: Iah, y los dioses Jonsu y Thot\nIncas: Mama Killa\nVikingos: Máni\nÁrabes: Qamar\nIndia: Chandra o Soma\nBabilonia: Sin (Nanna)"],
+                  ["Naturaleza", "Luminaria nocturna, femenina, fría y húmeda"],
+                  ["Simboliza", "Emociones, hogar, madre, memoria, hábitos y el cuerpo"],
+                  ["Regente de", "Cáncer ♋︎"],
+                  ["Dignidades", "Exaltada en Tauro · Exilio en Capricornio · Caída en Escorpio"],
+                  ["Retorno", "27,3 días: unos 2 días y medio en cada signo. De luna nueva a luna nueva: 29,5 días"],
+                  ["Retrógrada", "Nunca"]],
+          astroCurio: "Los nodos lunares, los puntos donde su órbita cruza el camino del Sol, marcan dónde ocurren los eclipses. En astrología se leen como el camino evolutivo (Nodo Norte y Nodo Sur)." },
+        { n: "Mercurio", r: 6, d: 110, per: 0.241, inc: 0, col: "#a8a39d", tex: "mercurio.jpg", glifo: "☿︎",
           dato: [["Tipo", "Planeta rocoso"], ["Diámetro", "4.879 km"], ["Distancia al Sol", "57,9 millones de km"], ["Rotación", "59 días terrestres"], ["Año", "88 días"], ["Lunas", "0"]],
           curio: "Es el planeta más chico y el más cercano al Sol, pero no el más caliente.",
-          astro: [["Mitología", "Hermes (griego): mensajero de los dioses, guía de las almas y patrono de viajeros y comerciantes"],
+          astro: [["Mitología", "Grecia: Hermes · Roma: Mercurio. Mensajero de los dioses, guía de las almas y patrono de viajeros y comerciantes"],
+                  ["Otras culturas", "Egipto: Sebegu; los griegos identificaron a Hermes con Thot\nVikingos: Odín (Wōden), de ahí «Wednesday», el miércoles\nÁrabes: Utarid\nIndia: Budha\nBabilonia: Nabu, dios de los escribas\nChina: Shuixing, la estrella del agua"],
                   ["Naturaleza", "Neutro y cambiante: toma el carácter de los astros con que se junta; frío y seco"],
                   ["Simboliza", "Mente, palabra, aprendizaje, comercio, viajes cortos y hermanos"],
-                  ["Regente de", "Géminis ♊\uFE0E y Virgo ♍\uFE0E"],
+                  ["Regente de", "Géminis ♊︎ y Virgo ♍︎"],
                   ["Dignidades", "Exaltado en Virgo · Exilio en Sagitario y Piscis · Caída en Piscis"],
                   ["Retorno", "Alrededor de 1 año, porque acompaña al Sol. Pasa de 2 semanas a 2 meses en cada signo"],
                   ["Retrógrado", "3 o 4 veces por año, unas 3 semanas cada vez"]],
           astroCurio: "Visto desde la Tierra nunca se aleja más de unos 28° del Sol. Sus retrogradaciones son las más famosas: se las asocia con malentendidos y demoras." },
-        { n: "Venus", r: 10, d: 150, per: 0.615, inc: 0, col: "#e8c27a", tex: "venus.jpg", glifo: "\u2640\uFE0E",
+        { n: "Venus", r: 10, d: 150, per: 0.615, inc: 0, col: "#e8c27a", tex: "venus.jpg", glifo: "♀︎",
           dato: [["Tipo", "Planeta rocoso"], ["Diámetro", "12.104 km"], ["Distancia al Sol", "108,2 millones de km"], ["Rotación", "243 días (al revés)"], ["Año", "225 días"], ["Lunas", "0"]],
           curio: "Es el más caliente por su atmósfera densa, y su día dura más que su año.",
-          astro: [["Mitología", "Afrodita (griego): diosa del amor y la belleza, nacida de la espuma del mar"],
+          astro: [["Mitología", "Grecia: Afrodita · Roma: Venus. Diosa del amor y la belleza, nacida de la espuma del mar"],
+                  ["Otras culturas", "Mayas: Chak Ek', la gran estrella, clave en su calendario\nMexicas: Quetzalcóatl\nIncas: Ch'aska Quyllur, el lucero\nVikingos: Frigg o Freyja, de ahí «Friday», el viernes\nÁrabes: Zuhra\nIndia: Shukra\nBabilonia: Ishtar\nChina: Jinxing, la estrella del metal"],
                   ["Naturaleza", "Femenina, benéfica menor; templada, fría y húmeda"],
                   ["Simboliza", "Amor, placer, belleza, arte, armonía, valores y dinero"],
-                  ["Regente de", "Tauro ♉\uFE0E y Libra ♎\uFE0E"],
+                  ["Regente de", "Tauro ♉︎ y Libra ♎︎"],
                   ["Dignidades", "Exaltada en Piscis · Exilio en Aries y Escorpio · Caída en Virgo"],
                   ["Retorno", "Alrededor de 1 año, porque acompaña al Sol. Unas 4 o 5 semanas por signo"],
                   ["Retrógrada", "Cada 19 meses, durante unos 40 días"]],
           astroCurio: "Es la estrella de la mañana o de la tarde: nunca se aleja más de 47° del Sol. Cada 8 años dibuja en el cielo un pentagrama casi perfecto." },
-        { n: "Tierra", r: 11, d: 200, per: 1, inc: 0, col: "#3b7ddd", tex: "tierra.jpg", glifo: "\u2641\uFE0E",
+        { n: "Tierra", r: 11, d: 200, per: 1, inc: 0, col: "#3b7ddd", tex: "tierra.jpg", glifo: "♁︎",
           dato: [["Tipo", "Planeta rocoso"], ["Diámetro", "12.742 km"], ["Distancia al Sol", "149,6 millones de km"], ["Rotación", "24 horas"], ["Año", "365,25 días"], ["Lunas", "1 (la Luna)"]],
           curio: "El único lugar conocido con vida. El 71 % de su superficie es agua.",
-          astro: [["Mitología", "Gea (griego), Tellus o Terra (romano): la Madre Tierra, origen de los dioses"],
+          astro: [["Mitología", "Grecia: Gea · Roma: Tellus o Terra. La Madre Tierra, origen de los dioses"],
+                  ["Otras culturas", "Egipto: Geb, dios de la tierra\nIncas: Pachamama\nVikingos: Jörð, madre de Thor\nÁrabes: al-Ard\nIndia: Bhumi o Prithvi\nChina: Diqiu"],
                   ["Papel", "Es el punto de observación: la carta natal se levanta desde la Tierra, por eso no aparece como planeta"],
                   ["Regente de", "Ningún signo en la tradición"],
                   ["Ejes", "De la rotación de la Tierra nacen el Ascendente, el Medio Cielo y las 12 casas"],
-                  ["La Luna ☽\uFE0E", "Selene (griego), Diana (romano). Luminaria nocturna, femenina, fría y húmeda: emociones, hogar, madre y memoria"],
-                  ["Luna: regente", "Cáncer ♋\uFE0E · Exaltada en Tauro · Exilio en Capricornio · Caída en Escorpio"],
-                  ["Luna: retorno", "27,3 días: pasa unos 2 días y medio en cada signo. Nunca retrograda"]],
+                  ["Estaciones", "Los equinoccios y solsticios abren los signos cardinales: Aries, Cáncer, Libra y Capricornio (zodíaco tropical)"]],
           astroCurio: "El zodíaco es la franja del cielo por donde vemos pasar al Sol a lo largo del año, mirado desde aquí. Por eso la astrología es geocéntrica." },
-        { n: "Marte", r: 8, d: 250, per: 1.881, inc: 0, col: "#c1440e", tex: "marte.jpg", glifo: "\u2642\uFE0E",
+        { n: "Marte", r: 8, d: 250, per: 1.881, inc: 0, col: "#c1440e", tex: "marte.jpg", glifo: "♂︎",
           dato: [["Tipo", "Planeta rocoso"], ["Diámetro", "6.779 km"], ["Distancia al Sol", "227,9 millones de km"], ["Rotación", "24 h 37 min"], ["Año", "687 días"], ["Lunas", "2 (Fobos y Deimos)"]],
           curio: "Tiene el Monte Olimpo, el volcán más grande del sistema solar.",
-          astro: [["Mitología", "Ares (griego): dios de la guerra. Sus lunas llevan el nombre de sus hijos, Fobos (el miedo) y Deimos (el terror)"],
+          astro: [["Mitología", "Grecia: Ares · Roma: Marte. Dios de la guerra. Sus lunas llevan el nombre de sus hijos, Fobos (el miedo) y Deimos (el terror)"],
+                  ["Otras culturas", "Egipto: Har Decher, «Horus el Rojo»\nVikingos: Tyr, de ahí «Tuesday», el martes\nÁrabes: al-Mirrikh\nIndia: Mangala\nBabilonia: Nergal, dios de la guerra y la peste\nChina: Huoxing, la estrella del fuego"],
                   ["Naturaleza", "Masculino, maléfico menor; caliente y seco"],
                   ["Simboliza", "Acción, deseo, coraje, energía, competencia y conflicto"],
-                  ["Regente de", "Aries ♈\uFE0E (y Escorpio ♏\uFE0E en la tradición)"],
+                  ["Regente de", "Aries ♈︎ (y Escorpio ♏︎ en la tradición)"],
                   ["Dignidades", "Exaltado en Capricornio · Exilio en Libra y Tauro · Caída en Cáncer"],
                   ["Retorno", "Cerca de 2 años (1 año y 10 meses en promedio). Unas 6 semanas por signo, hasta 7 meses si retrograda"],
                   ["Retrógrado", "Cada 26 meses, durante unos 2 meses y medio"]],
           astroCurio: "Cuando retrograda está en oposición al Sol: es cuando más cerca está de la Tierra y más rojo y brillante se lo ve de noche." },
-        { n: "Júpiter", r: 30, d: 360, per: 11.86, inc: 0, col: "#d2a679", tex: "jupiter.jpg", glifo: "\u2643\uFE0E",
+        { n: "Júpiter", r: 30, d: 360, per: 11.86, inc: 0, col: "#d2a679", tex: "jupiter.jpg", glifo: "♃︎",
           dato: [["Tipo", "Gigante gaseoso"], ["Diámetro", "139.820 km"], ["Distancia al Sol", "778,5 millones de km"], ["Rotación", "9 h 56 min"], ["Año", "11,9 años"], ["Lunas", "Más de 90"]],
           curio: "La Gran Mancha Roja es una tormenta más grande que la Tierra.",
-          astro: [["Mitología", "Zeus (griego): rey de los dioses del Olimpo y señor del rayo"],
+          astro: [["Mitología", "Grecia: Zeus · Roma: Júpiter. Rey de los dioses del Olimpo y señor del rayo"],
+                  ["Otras culturas", "Egipto: una de las formas de Horus\nVikingos: Thor, de ahí «Thursday», el jueves\nÁrabes: al-Mushtari\nIndia: Brihaspati o Guru, maestro de los dioses\nBabilonia: Marduk, rey de los dioses\nChina: Muxing, la estrella de la madera"],
                   ["Naturaleza", "Masculino, benéfico mayor; caliente y húmedo"],
                   ["Simboliza", "Expansión, abundancia, suerte, fe, sabiduría y viajes largos"],
-                  ["Regente de", "Sagitario ♐\uFE0E (y Piscis ♓\uFE0E en la tradición)"],
+                  ["Regente de", "Sagitario ♐︎ (y Piscis ♓︎ en la tradición)"],
                   ["Dignidades", "Exaltado en Cáncer · Exilio en Géminis y Virgo · Caída en Capricornio"],
                   ["Retorno", "Unos 12 años: más o menos un año en cada signo"],
                   ["Retrógrado", "Todos los años, durante unos 4 meses"]],
           astroCurio: "Su retorno coincide con los 12, 24, 36, 48... años de vida, y se asocia con nuevos ciclos de crecimiento." },
-        { n: "Saturno", r: 25, d: 470, per: 29.46, inc: 0, col: "#e3cf96", tex: "saturno.jpg", glifo: "\u2644\uFE0E",
+        { n: "Saturno", r: 25, d: 470, per: 29.46, inc: 0, col: "#e3cf96", tex: "saturno.jpg", glifo: "♄︎",
           dato: [["Tipo", "Gigante gaseoso"], ["Diámetro", "116.460 km"], ["Distancia al Sol", "1.434 millones de km"], ["Rotación", "10 h 33 min"], ["Año", "29,5 años"], ["Lunas", "Más de 140"]],
           curio: "Es tan poco denso que, en una pileta gigante, flotaría.",
-          astro: [["Mitología", "Cronos (griego): titán que gobernaba la cosecha y fue padre de Zeus; se lo asocia con el tiempo"],
+          astro: [["Mitología", "Grecia: Cronos · Roma: Saturno. Titán que gobernaba la cosecha y fue padre de Zeus; se lo asocia con el tiempo"],
+                  ["Otras culturas", "Egipto: otra forma de Horus, «Horus, toro del cielo»\nÁrabes: Zuhal\nIndia: Shani, «el que avanza lento»\nBabilonia: Ninurta\nChina: Tuxing, la estrella de la tierra\nEn inglés su día es el sábado: «Saturday»"],
                   ["Naturaleza", "Masculino, maléfico mayor; frío y seco"],
                   ["Simboliza", "Límites, responsabilidad, estructura, disciplina, tiempo y madurez"],
-                  ["Regente de", "Capricornio ♑\uFE0E (y Acuario ♒\uFE0E en la tradición)"],
+                  ["Regente de", "Capricornio ♑︎ (y Acuario ♒︎ en la tradición)"],
                   ["Dignidades", "Exaltado en Libra · Exilio en Cáncer y Leo · Caída en Aries"],
                   ["Retorno", "Unos 29,5 años: cerca de 2 años y medio en cada signo"],
                   ["Retrógrado", "Todos los años, durante unos 4 meses y medio"]],
           astroCurio: "El famoso «retorno de Saturno», alrededor de los 29 y los 58 años, se asocia con la entrada en la madurez y los grandes balances de la vida." },
-        { n: "Urano", r: 17, d: 560, per: 84.01, inc: 0, col: "#9fe3e8", tex: "urano.jpg", glifo: "\u2645\uFE0E",
+        { n: "Urano", r: 17, d: 560, per: 84.01, inc: 0, col: "#9fe3e8", tex: "urano.jpg", glifo: "♅︎",
           dato: [["Tipo", "Gigante helado"], ["Diámetro", "50.724 km"], ["Distancia al Sol", "2.871 millones de km"], ["Rotación", "17 h 14 min"], ["Año", "84 años"], ["Lunas", "Más de 25"]],
           curio: "Gira acostado: su eje está inclinado casi 98 grados.",
-          astro: [["Mitología", "Urano (Ouranos): el Cielo primordial, padre de los titanes y abuelo de Zeus"],
+          astro: [["Mitología", "Grecia: Urano (Ouranos) · Roma: Caelus. El Cielo primordial, padre de los titanes y abuelo de Zeus"],
+                  ["Otras culturas", "Apenas se ve a simple vista: las culturas antiguas no lo distinguían de las estrellas\nHerschel quiso llamarlo «Georgium Sidus», la estrella de Jorge (por el rey Jorge III)\nIndia (hindi): Arun\nChina: Tianwangxing, la estrella del rey del cielo"],
                   ["Naturaleza", "Planeta transpersonal y generacional; eléctrico, repentino e imprevisible"],
                   ["Simboliza", "Cambios bruscos, rebeldía, originalidad, libertad y tecnología"],
-                  ["Regente de", "Acuario ♒\uFE0E (regencia moderna)"],
+                  ["Regente de", "Acuario ♒︎ (regencia moderna)"],
                   ["Dignidades", "Exaltado en Escorpio · Exilio en Leo (según autores modernos)"],
                   ["Retorno", "84 años: unos 7 años en cada signo"],
                   ["Retrógrado", "Todos los años, durante unos 5 meses"]],
           astroCurio: "Fue el primer planeta descubierto con telescopio (Herschel, 1781). Su oposición, hacia los 42 años, se vincula con la crisis de la mitad de la vida." },
-        { n: "Neptuno", r: 16, d: 640, per: 164.8, inc: 0, col: "#3f5fe0", tex: "neptuno.jpg", glifo: "\u2646\uFE0E",
+        { n: "Neptuno", r: 16, d: 640, per: 164.8, inc: 0, col: "#3f5fe0", tex: "neptuno.jpg", glifo: "♆︎",
           dato: [["Tipo", "Gigante helado"], ["Diámetro", "49.244 km"], ["Distancia al Sol", "4.495 millones de km"], ["Rotación", "16 h 6 min"], ["Año", "165 años"], ["Lunas", "Más de 14"]],
           curio: "Tiene los vientos más rápidos del sistema solar: más de 2.000 km/h.",
-          astro: [["Mitología", "Poseidón (griego): dios del mar, de los terremotos y de los caballos"],
+          astro: [["Mitología", "Grecia: Poseidón · Roma: Neptuno. Dios del mar, de los terremotos y de los caballos"],
+                  ["Otras culturas", "Invisible a simple vista: las culturas antiguas no lo conocieron\nLe Verrier, que calculó dónde estaba, propuso su nombre\nIndia (hindi): Varun, dios de las aguas\nChina: Haiwangxing, la estrella del rey del mar"],
                   ["Naturaleza", "Planeta transpersonal y generacional; sutil, difuso y receptivo"],
                   ["Simboliza", "Sueños, intuición, compasión, espiritualidad, arte e ilusiones"],
-                  ["Regente de", "Piscis ♓\uFE0E (regencia moderna)"],
+                  ["Regente de", "Piscis ♓︎ (regencia moderna)"],
                   ["Dignidades", "Exaltación discutida (Cáncer o Leo) · Exilio en Virgo"],
                   ["Retorno", "165 años: unos 14 años en cada signo"],
                   ["Retrógrado", "Todos los años, durante unos 5 meses"]],
           astroCurio: "Se descubrió en 1846 por cálculo matemático antes de verlo con el telescopio. Nadie llega a vivir un retorno completo de Neptuno." },
-        { n: "Plutón", r: 5, d: 730, per: 248, inc: 17, col: "#d9bfa0", tex: "pluton.jpg", glifo: "\u2647\uFE0E",
+        { n: "Plutón", r: 5, d: 730, per: 248, inc: 17, col: "#d9bfa0", tex: "pluton.jpg", glifo: "♇︎",
           dato: [["Tipo", "Planeta enano (desde 2006)"], ["Diámetro", "2.377 km"], ["Distancia al Sol", "5.906 millones de km (media)"], ["Rotación", "6,4 días (al revés)"], ["Año", "248 años"], ["Lunas", "5 (la mayor es Caronte)"]],
           curio: "Su órbita está inclinada 17° y es tan alargada que a veces queda más cerca del Sol que Neptuno. En 2015 la sonda New Horizons fotografió su gran «corazón» de hielo.",
-          astro: [["Mitología", "Hades (griego), Plutón (romano): señor del inframundo y de las riquezas ocultas bajo la tierra"],
+          astro: [["Mitología", "Grecia: Hades · Roma: Plutón. Señor del inframundo y de las riquezas ocultas bajo la tierra"],
+                  ["Otras culturas", "Descubierto en 1930: las culturas antiguas no lo conocieron\nSu nombre lo sugirió Venetia Burney, una niña inglesa de 11 años\nIndia (hindi): Yama, dios de la muerte\nChina: Mingwangxing, la estrella del rey del inframundo"],
                   ["Naturaleza", "Planeta transpersonal y generacional; intenso, profundo y transformador"],
                   ["Simboliza", "Transformación, muerte y renacimiento, poder, lo oculto y lo inconsciente"],
-                  ["Regente de", "Escorpio ♏\uFE0E (regencia moderna, compartida con Marte)"],
+                  ["Regente de", "Escorpio ♏︎ (regencia moderna, compartida con Marte)"],
                   ["Dignidades", "Exaltación discutida (Aries, Leo o Escorpio) · Exilio en Tauro"],
                   ["Retorno", "248 años. Por su órbita alargada pasa entre 12 y 32 años en cada signo"],
                   ["Retrógrado", "Todos los años, durante unos 5 o 6 meses"]],
           astroCurio: "Aunque la astronomía lo pasó a planeta enano en 2006, la astrología lo sigue usando. Fue descubierto en 1930 por Clyde Tombaugh." }
     ]
 
+    // Índices útiles: la Luna se dibuja junto a la Tierra; el resto orbita al Sol
+    readonly property int iLuna: cuerpos.findIndex(c => c.n === "Luna")
+    readonly property int iTierra: cuerpos.findIndex(c => c.n === "Tierra")
+    readonly property var idxPlanetas: cuerpos.map((c, i) => i).filter(i => i > 0 && i !== iLuna)
+
     function posDe(i) {
         if (i <= 0) return Qt.vector3d(0, 0, 0)
-        let o = planetas.objectAt(i - 1)
+        if (i === iLuna) {
+            let t = planetas.objectAt(idxPlanetas.indexOf(iTierra))
+            return t ? t.luna.scenePosition : Qt.vector3d(0, 0, 0)
+        }
+        let o = planetas.objectAt(idxPlanetas.indexOf(i))
         return o ? o.planeta.scenePosition : Qt.vector3d(0, 0, 0)
     }
 
@@ -295,11 +325,13 @@ Window {
 
         Repeater3D {
             id: planetas
-            model: app.cuerpos.length - 1
+            model: app.idxPlanetas
             delegate: Node {
                 id: plano
-                property var c: app.cuerpos[index + 1]
+                property int ci: modelData            // índice en app.cuerpos
+                property var c: app.cuerpos[ci]
                 property alias planeta: p
+                property alias luna: lunaM
                 eulerRotation.x: c.inc          // inclinación de la órbita
 
                 Node {
@@ -313,7 +345,7 @@ Window {
                         eulerRotation.x: -plano.c.inc   // el planeta queda derecho
 
                         Model {
-                            property int idx: index + 1
+                            property int idx: plano.ci
                             source: "#Sphere"
                             pickable: true
                             scale: Qt.vector3d(plano.c.r / 50, plano.c.r / 50, plano.c.r / 50)
@@ -331,7 +363,7 @@ Window {
                             visible: plano.c.n === "Saturno"
                             eulerRotation.z: 22
                             Model {
-                                property int idx: index + 1
+                                property int idx: plano.ci
                                 pickable: parent.visible
                                 source: "#Rectangle"
                                 eulerRotation.x: -90
@@ -350,6 +382,9 @@ Window {
                             visible: plano.c.n === "Tierra"
                             eulerRotation.y: app.t * 120
                             Model {
+                                id: lunaM
+                                property int idx: app.iLuna
+                                pickable: parent.visible
                                 x: 22
                                 source: "#Sphere"
                                 scale: Qt.vector3d(0.06, 0.06, 0.06)
@@ -523,6 +558,34 @@ Window {
         }
 
         // --- Barra / grilla de cuerpos ---
+        // Mide los nombres (en negrita, a 100 px) para calcular qué tamaño entra a lo ancho
+        Item {
+            visible: false
+            Repeater {
+                id: medidor
+                model: app.cuerpos.length
+                delegate: Text { text: app.cuerpos[index].n; font.pixelSize: 100; font.bold: true }
+            }
+        }
+        // En horizontal todos los botones van en una fila: botones compactos y,
+        // si aun así no entran, se achican hasta ocupar justo el ancho disponible.
+        property real anchoNombres100: {
+            let suma = 0
+            for (let i = 0; i < medidor.count; i++) {
+                let it = medidor.itemAt(i)
+                if (it) suma += it.implicitWidth
+            }
+            return suma
+        }
+        property real fsBarra: {
+            if (app.retrato) return app.fsB
+            let n = app.cuerpos.length
+            // ancho total por unidad de fs: textos + (relleno + punto + separación) + espacios
+            let k = anchoNombres100 * 0.0085 + n * (0.8 + 0.55 + 0.25) + (n - 1) * 0.15
+            let disponible = ui.width - ui.mIzq - ui.mDer
+            return k > 0 ? Math.max(8, Math.min(app.fsB, disponible / k * 0.97)) : app.fsB
+        }
+
         Flickable {
             id: barra
             anchors.bottom: parent.bottom
@@ -536,12 +599,15 @@ Window {
                 id: grilla
                 // En vertical: 4 columnas de botones grandes y parejos
                 columns: app.retrato ? 4 : app.cuerpos.length
-                spacing: app.fs * 0.4
+                spacing: app.retrato ? app.fs * 0.4 : ui.fsBarra * 0.15
                 property real anchoCelda: app.retrato ? (ui.width - ui.mIzq - ui.mDer - spacing * (columns - 1)) / columns : 0
                 Repeater {
                     model: app.cuerpos.length
                     delegate: Chip {
-                        fs: app.fsB
+                        fs: ui.fsBarra
+                        pad: app.retrato ? 1.4 : 0.8
+                        escPunto: app.retrato ? 0.8 : 0.55
+                        sepPunto: app.retrato ? 0.4 : 0.25
                         ancho: grilla.anchoCelda
                         texto: app.cuerpos[index].n
                         punto: app.cuerpos[index].col
@@ -643,6 +709,9 @@ Window {
         property real ancho: 0
         property string nombreAcc: ""          // nombre para TalkBack si el texto es un símbolo
         property color colorActivo: "#3355aa"
+        property real pad: 1.4                 // relleno horizontal (en unidades de fs)
+        property real escPunto: 0.8            // tamaño del punto de color
+        property real sepPunto: 0.4            // separación punto-texto
         signal click()
         Accessible.role: Accessible.Button
         Accessible.name: nombreAcc !== "" ? nombreAcc : texto
@@ -650,7 +719,7 @@ Window {
         Accessible.checkable: marcable
         Accessible.checked: activo
         Accessible.onPressAction: ch.click()
-        width: ancho > 0 ? ancho : filaChip.width + fs * 1.4
+        width: ancho > 0 ? ancho : filaChip.width + fs * pad
         height: fs * 2.4
         radius: height / 2
         color: activo ? colorActivo : (maCh.pressed ? "#2a3350" : "#c0182036")
@@ -659,10 +728,10 @@ Window {
         Row {
             id: filaChip
             anchors.centerIn: parent
-            spacing: ch.fs * 0.4
+            spacing: ch.conPunto ? ch.fs * ch.sepPunto : 0
             Rectangle {
                 visible: ch.conPunto
-                width: ch.fs * 0.8; height: width; radius: width / 2
+                width: ch.fs * ch.escPunto; height: width; radius: width / 2
                 color: ch.punto
                 anchors.verticalCenter: parent.verticalCenter
             }
